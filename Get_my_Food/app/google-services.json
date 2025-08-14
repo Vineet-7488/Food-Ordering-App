@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "829434952940",
+    "project_id": "get-my-food-c8a5c",
+    "storage_bucket": "get-my-food-c8a5c.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:829434952940:android:2ccfd4210b179e972ff9c9",
+        "android_client_info": {
+          "package_name": "com.example.get_my_food"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCbSI4-BNxt9eGyWr7wm0oWNxHvQHZ5Ta0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
